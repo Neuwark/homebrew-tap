@@ -6,25 +6,25 @@ cask "neulab" do
     end
   end
 
-  version "0.3.0"
+  version "0.3.1"
 
   on_macos do
     on_arm do
-      sha256 "3b7dc176f2418e96b2ca828567dfc2347095e05e826434813a58d4eee811a9da"
+      sha256 "958978f7ba2d9cd3119270682dcb92a2d9433378ead269be2ab0ee785c745329"
       url "https://github.com/Neuwark/neulab-cli/releases/download/v#{version}/neulab_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "50744917c878c9c3b52ab2d904a2b4e0c38ff8bff590894974f963adf41071a9"
+      sha256 "e4e8e73c4daf0160d6fe7a7c957b8d9cf855502b1b374475b52eaf464de5060d"
       url "https://github.com/Neuwark/neulab-cli/releases/download/v#{version}/neulab_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "7fce38897b9bba99a2e8b7017f002d163fe844662ebba46ed334eac129318a28"
+      sha256 "f55201a01167a34367d215800f8a7f8d2de2bbc5a4dc7ffbb9597f15be5bcdce"
       url "https://github.com/Neuwark/neulab-cli/releases/download/v#{version}/neulab_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "063ca323a87e0cbb1682d03f1fc1638e65d652d61936d26244643d81dd01828b"
+      sha256 "0432c292bb3e5bfc88c1d58b500689ce5cc1f42f6a2eb9efc2d68cee722f81cd"
       url "https://github.com/Neuwark/neulab-cli/releases/download/v#{version}/neulab_#{version}_linux_amd64.tar.gz"
     end
   end
